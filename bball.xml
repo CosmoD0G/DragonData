@@ -1,0 +1,1312 @@
+<bbgame source="Basketball LiveStats In-Arena Tool" toolVersion="2.6.0" version="1.1.1" generated="Oct 30, 2025">
+  <venue visid="XUL" visname="Xavier University of Louisiana" homeid="Drexel" homename="Drexel" date="10/30/2025" location="Daskalakis Athletic Center" start="05:46 PM" attend="230" leaguegame="N" neutralgame="N" nitegame="N" postseason="N">
+    <officials text="Timothy  Green, Shawn Goode, Lori Deutsch">
+    </officials>
+    <rules prds="4" minutes="10" minutesot="5" fouls="5" qh="Q">
+    </rules>
+  </venue>
+  <status complete="Y" period="4" clock="00:00" running="F">
+  </status>
+  <team vh="V" code="" id="XUL" name="Xavier University of Louisiana">
+    <linescore line="9,8,6,14" score="37">
+      <lineprd prd="1" score="9">
+      </lineprd>
+      <lineprd prd="2" score="8">
+      </lineprd>
+      <lineprd prd="3" score="6">
+      </lineprd>
+      <lineprd prd="4" score="14">
+      </lineprd>
+    </linescore>
+    <totals>
+      <stats fgm="14" fga="50" fgm3="3" fga3="19" ftm="6" fta="6" tp="37" blk="5" stl="2" ast="6" min="200" oreb="4" dreb="23" treb="27" pf="9" tf="0" to="13" dq="0" fgpct="28" fg3pct="15.8" ftpct="100">
+      </stats>
+      <special vh="V" pts_to="0" pts_ch2="2" pts_paint="14" pts_fastb="0" pts_bench="10" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <statsbyprd prd="1" fgm="4" fga="12" fgm3="1" fga3="3" ftm="0" fta="0" tp="9" blk="0" stl="0" ast="2" min="50" oreb="2" dreb="3" treb="5" pf="0" tf="0" to="6" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="4" fga="17" fgm3="0" fga3="10" ftm="0" fta="0" tp="8" blk="1" stl="1" ast="1" min="50" oreb="2" dreb="6" treb="8" pf="4" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="10" fgm3="0" fga3="3" ftm="4" fta="4" tp="6" blk="2" stl="0" ast="0" min="50" oreb="0" dreb="10" treb="10" pf="4" tf="0" to="3" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="5" fga="11" fgm3="2" fga3="3" ftm="2" fta="2" tp="14" blk="2" stl="1" ast="3" min="50" oreb="0" dreb="4" treb="4" pf="1" tf="0" to="3" dq="0">
+      </statsbyprd>
+    </totals>
+    <player uni="2" code="2" name="Williams, Jala" checkname="WILLIAMS,JALA" class="" gp="0" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+    </player>
+    <player uni="3" code="3" name="Swan, Shania" checkname="SWAN,SHANIA" class="" gp="0" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+    </player>
+    <player uni="4" code="4" name="Tillison, Tiarra" checkname="TILLISON,TIARRA" class="" gp="1" gs="1" pos="G" oncourt="N">
+      <stats fgm="1" fga="6" fgm3="0" fga3="2" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="4" min="38" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="2" dq="0" fgpct="16.7" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="2" min="10" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="10" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="10" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="8" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="10" code="10" name="Black, Fatima" checkname="BLACK,FATIMA" class="" gp="1" gs="1" pos="C" oncourt="Y">
+      <stats fgm="3" fga="7" fgm3="2" fga3="4" ftm="0" fta="0" tp="8" blk="2" stl="0" ast="0" min="22" sec="-" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0" fgpct="42.9" fg3pct="50" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="7" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="3" fga="4" fgm3="2" fga3="2" ftm="0" fta="0" tp="8" blk="1" stl="0" ast="0" min="7" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="11" code="11" name="Martin, Ryli" checkname="MARTIN,RYLI" class="" gp="1" gs="1" pos="G" oncourt="N">
+      <stats fgm="0" fga="6" fgm3="0" fga3="3" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="23" sec="-" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="4" fgm3="0" fga3="3" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" sec="+" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="12" code="12" name="Harris, Taylor" checkname="HARRIS,TAYLOR" class="" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="0" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="5" sec="+" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="2" sec="+" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="14" code="14" name="Katembo, Fatima" checkname="KATEMBO,FATIMA" class="" gp="1" gs="1" pos="F" oncourt="N">
+      <stats fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="1" stl="1" ast="0" min="17" sec="-" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="2" dq="0" fgpct="33.3" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="5" sec="+" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="0" min="4" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="15" code="15" name="Bou Harb, Yara " checkname="BOU HARB,YARA " class="" gp="0" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+    </player>
+    <player uni="21" code="21" name="Alamillo, Reina" checkname="ALAMILLO,REINA" class="" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="22" code="22" name="Sigure, Laila" checkname="SIGURE,LAILA" class="" gp="1" gs="0" pos="G" oncourt="N">
+      <stats fgm="4" fga="9" fgm3="0" fga3="2" ftm="0" fta="0" tp="8" blk="0" stl="0" ast="0" min="19" sec="+" oreb="0" dreb="4" treb="4" pf="2" tf="0" to="1" dq="0" fgpct="44.4" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="2" fga="4" fgm3="0" fga3="1" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="4" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="2" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="6" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="+" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="23" code="23" name="Morrison, Gabrielle" checkname="MORRISON,GABRIELLE" class="" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="2" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="2" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="24" code="24" name="James, Pebbles" checkname="JAMES,PEBBLES" class="" gp="1" gs="0" pos="F" oncourt="Y">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="30" code="30" name="Montgomery, Mya" checkname="MONTGOMERY,MYA" class="" gp="0" gs="0" pos="F" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+    </player>
+    <player uni="32" code="32" name="Blanton, Alicia" checkname="BLANTON,ALICIA" class="" gp="1" gs="1" pos="F" oncourt="N">
+      <stats fgm="5" fga="14" fgm3="1" fga3="5" ftm="4" fta="4" tp="15" blk="1" stl="0" ast="1" min="32" sec="+" oreb="1" dreb="8" treb="9" pf="1" tf="0" to="4" dq="0" fgpct="35.7" fg3pct="20" ftpct="100">
+      </stats>
+      <statsbyprd prd="1" fgm="2" fga="5" fgm3="1" fga3="1" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="8" sec="+" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="3" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="4" fgm3="0" fga3="3" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="8" sec="-" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="3" fgm3="0" fga3="1" ftm="2" fta="2" tp="4" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="5" treb="5" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="0" ftm="2" fta="2" tp="4" blk="1" stl="0" ast="1" min="6" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="34" code="34" name="Cage, Kyla" checkname="CAGE,KYLA" class="" gp="1" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="15" sec="-" oreb="1" dreb="2" treb="3" pf="1" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="-" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="35" code="35" name="Thomas, Tracy" checkname="THOMAS,TRACY" class="" gp="1" gs="0" pos="F" oncourt="N">
+      <stats fgm="0" fga="1" fgm3="0" fga3="0" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="1" min="18" sec="+" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0" fgpct="0" fg3pct="0" ftpct="100">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="0" min="6" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="3" sec="-" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="TM" code="TM" name="TEAM" checkname="TEAM" class="" gp="1" gs="0" oncourt="N">
+      <stats oreb="2" dreb="2" treb="4" pf="0" tf="0" to="0" dq="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+  </team>
+  <team vh="H" code="" id="Drexel" name="Drexel">
+    <linescore line="27,19,13,20" score="79">
+      <lineprd prd="1" score="27">
+      </lineprd>
+      <lineprd prd="2" score="19">
+      </lineprd>
+      <lineprd prd="3" score="13">
+      </lineprd>
+      <lineprd prd="4" score="20">
+      </lineprd>
+    </linescore>
+    <totals>
+      <stats fgm="32" fga="71" fgm3="7" fga3="29" ftm="8" fta="11" tp="79" blk="2" stl="7" ast="17" min="200" oreb="17" dreb="32" treb="49" pf="6" tf="0" to="4" dq="0" fgpct="45.1" fg3pct="24.1" ftpct="72.7">
+      </stats>
+      <special vh="H" pts_to="21" pts_ch2="19" pts_paint="42" pts_fastb="13" pts_bench="40" ties="0" leads="0" lead_time="2385" large_lead="42">
+      </special>
+      <statsbyprd prd="1" fgm="12" fga="19" fgm3="3" fga3="6" ftm="0" fta="0" tp="27" blk="1" stl="2" ast="8" min="50" oreb="3" dreb="6" treb="9" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="7" fga="17" fgm3="1" fga3="9" ftm="4" fta="4" tp="19" blk="0" stl="1" ast="4" min="50" oreb="4" dreb="11" treb="15" pf="1" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="4" fga="18" fgm3="1" fga3="10" ftm="4" fta="5" tp="13" blk="0" stl="1" ast="3" min="50" oreb="5" dreb="9" treb="14" pf="3" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="9" fga="17" fgm3="2" fga3="4" ftm="0" fta="2" tp="20" blk="1" stl="3" ast="2" min="50" oreb="5" dreb="6" treb="11" pf="2" tf="0" to="2" dq="0">
+      </statsbyprd>
+    </totals>
+    <player uni="2" code="2" name="Watkins, Mariah" checkname="WATKINS,MARIAH" class="" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="3" fga="4" fgm3="0" fga3="0" ftm="0" fta="1" tp="6" blk="0" stl="2" ast="2" min="18" sec="-" oreb="1" dreb="7" treb="8" pf="0" tf="0" to="0" dq="0" fgpct="75" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="2" min="3" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" sec="+" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="1" tp="2" blk="0" stl="0" ast="0" min="4" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="2" ast="0" min="6" sec="-" oreb="1" dreb="3" treb="4" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="3" code="3" name="Baker, Amaris" checkname="BAKER,AMARIS" class="" gp="1" gs="1" pos="G" oncourt="N">
+      <stats fgm="4" fga="12" fgm3="1" fga3="6" ftm="0" fta="0" tp="9" blk="0" stl="0" ast="2" min="26" sec="+" oreb="1" dreb="4" treb="5" pf="0" tf="0" to="1" dq="0" fgpct="33.3" fg3pct="16.7" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="3" fga="4" fgm3="1" fga3="1" ftm="0" fta="0" tp="7" blk="0" stl="0" ast="1" min="8" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="4" fgm3="0" fga3="4" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="8" sec="+" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="4" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="10" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="4" code="4" name="McNeill, Jalyn" checkname="MCNEILL,JALYN" class="" gp="1" gs="0" pos="F" oncourt="Y">
+      <stats fgm="1" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="7" sec="+" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0" fgpct="33.3" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="1" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="7" sec="+" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="8" code="8" name="Garcia Roig, Julia" checkname="GARCIA ROIG,JULIA" class="" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="4" fga="8" fgm3="0" fga3="2" ftm="0" fta="0" tp="8" blk="0" stl="2" ast="4" min="27" sec="-" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0" fgpct="50" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="7" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="1" min="6" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="2" min="6" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="2" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="7" sec="+" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="10" code="10" name="McGurk, Laine" checkname="MCGURK,LAINE" class="" gp="1" gs="1" pos="G" oncourt="N">
+      <stats fgm="6" fga="12" fgm3="4" fga3="10" ftm="2" fta="2" tp="18" blk="0" stl="1" ast="2" min="27" sec="-" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="1" dq="0" fgpct="50" fg3pct="40" ftpct="100">
+      </stats>
+      <statsbyprd prd="1" fgm="2" fga="2" fgm3="2" fga3="2" ftm="0" fta="0" tp="6" blk="0" stl="1" ast="0" min="7" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="2" fga="4" fgm3="0" fga3="2" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="1" min="5" sec="+" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="5" fgm3="1" fga3="5" ftm="2" fta="2" tp="5" blk="0" stl="0" ast="0" min="7" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="1" min="7" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="11" code="11" name="Evans, Deja" checkname="EVANS,DEJA" class="" gp="1" gs="1" pos="F" oncourt="N">
+      <stats fgm="3" fga="5" fgm3="0" fga3="0" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="0" min="18" sec="-" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="0" dq="0" fgpct="60" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="7" sec="-" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="6" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="12" code="12" name="O'Neill, Grace" checkname="O'NEILL,GRACE" class="" gp="1" gs="1" pos="G" oncourt="N">
+      <stats fgm="3" fga="9" fgm3="0" fga3="5" ftm="0" fta="0" tp="6" blk="0" stl="1" ast="3" min="15" sec="+" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="0" dq="0" fgpct="33.3" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="3" fga="6" fgm3="0" fga3="2" ftm="0" fta="0" tp="6" blk="0" stl="1" ast="3" min="5" sec="+" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="20" code="20" name="Rullo, Molly" checkname="RULLO,MOLLY" class="" gp="1" gs="0" pos="G" oncourt="N">
+      <stats fgm="5" fga="6" fgm3="1" fga3="1" ftm="4" fta="4" tp="15" blk="1" stl="0" ast="3" min="22" sec="+" oreb="1" dreb="2" treb="3" pf="4" tf="0" to="0" dq="0" fgpct="83.3" fg3pct="100" ftpct="100">
+      </stats>
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="6" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="3" fga="3" fgm3="1" fga3="1" ftm="4" fta="4" tp="11" blk="0" stl="0" ast="1" min="6" sec="+" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="4" sec="+" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="5" sec="+" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="23" code="23" name="Watkins, Bria" checkname="WATKINS,BRIA" class="" gp="1" gs="0" pos="G" oncourt="N">
+      <stats fgm="1" fga="4" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="11" oreb="2" dreb="2" treb="4" pf="0" tf="0" to="0" dq="0" fgpct="25" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="6" sec="+" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" sec="+" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="3" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="25" code="25" name="Gravley, Iriona" checkname="GRAVLEY,IRIONA" class="" gp="1" gs="0" pos="F" oncourt="Y">
+      <stats fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="2" tp="0" blk="0" stl="0" ast="0" min="5" sec="-" oreb="2" dreb="0" treb="2" pf="1" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="2" tp="0" blk="0" stl="0" ast="0" min="5" sec="-" oreb="2" dreb="0" treb="2" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="33" code="33" name="Jones, Emilee" checkname="JONES,EMILEE" class="" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="2" fga="5" fgm3="1" fga3="3" ftm="2" fta="2" tp="7" blk="0" stl="1" ast="0" min="7" sec="+" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="0" dq="0" fgpct="40" fg3pct="33.3" ftpct="100">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="1" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="0" min="2" sec="-" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="2" fga="4" fgm3="1" fga3="2" ftm="0" fta="0" tp="5" blk="0" stl="1" ast="0" min="6" sec="-" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="55" code="55" name="Lavin, Moly" checkname="LAVIN,MOLY" class="" gp="1" gs="1" pos="F" oncourt="N">
+      <stats fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="17" sec="-" oreb="3" dreb="3" treb="6" pf="0" tf="0" to="1" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="7" sec="-" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" sec="+" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="-" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="TM" code="TM" name="TEAM" checkname="TEAM" class="" gp="1" gs="0" oncourt="N">
+      <stats oreb="4" dreb="4" treb="8" pf="0" tf="0" to="0" dq="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" oreb="2" dreb="2" treb="4" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+  </team>
+  <plays format="tokens">
+    <period number="1" time="10:00">
+      <special vh="V" pts_to="0" pts_ch2="0" pts_paint="2" pts_fastb="0" pts_bench="4" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <special vh="H" pts_to="13" pts_ch2="4" pts_paint="14" pts_fastb="5" pts_bench="4" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <summary vh="V" fgm="4" fga="12" fgm3="1" fga3="3" ftm="0" fta="0" blk="0" stl="0" ast="2" oreb="1" dreb="3" treb="5" pf="0" tf="0" to="6">
+      </summary>
+      <summary vh="H" fgm="12" fga="19" fgm3="3" fga3="6" ftm="0" fta="0" blk="1" stl="2" ast="8" oreb="2" dreb="5" treb="9" pf="0" tf="0" to="1">
+      </summary>
+      <play vh="H" time="09:45" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="GOOD" type="JUMPER" vscore="0" hscore="2" side="left">
+      </play>
+      <play vh="H" time="09:45" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="09:22" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="09:22" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="STEAL" side="left">
+      </play>
+      <play vh="H" time="09:17" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="GOOD" type="LAYUP" fastb="Y" vscore="0" hscore="4" side="left">
+      </play>
+      <play vh="H" time="09:17" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="09:04" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="09:00" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="08:46" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="08:43" uni="TM" team="Drexel" checkname="TEAM" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="08:40" uni="11" team="Drexel" checkname="EVANS,DEJA" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="08:37" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="08:34" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="GOOD" type="LAYUP" vscore="0" hscore="6" side="left">
+      </play>
+      <play vh="H" time="08:26" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="08:26" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="08:10" uni="11" team="XUL" checkname="MARTIN,RYLI" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="08:07" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="V" time="08:06" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="07:43" uni="11" team="Drexel" checkname="EVANS,DEJA" action="GOOD" type="LAYUP" vscore="0" hscore="8" side="left">
+      </play>
+      <play vh="V" time="07:32" uni="10" team="XUL" checkname="BLACK,FATIMA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="07:28" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="07:24" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="V" time="07:19" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="07:12" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="GOOD" type="3PTR" vscore="3" hscore="8" side="right">
+      </play>
+      <play vh="V" time="07:12" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="ASSIST" side="right">
+      </play>
+      <play vh="H" time="06:42" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="06:40" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="06:39" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="GOOD" type="LAYUP" vscore="3" hscore="10" side="left">
+      </play>
+      <play vh="H" time="06:39" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="06:22" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="06:22" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="06:22" uni="10" team="XUL" checkname="BLACK,FATIMA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="06:22" uni="11" team="XUL" checkname="MARTIN,RYLI" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="06:22" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="06:22" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="06:22" uni="34" team="XUL" checkname="CAGE,KYLA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="06:22" uni="35" team="XUL" checkname="THOMAS,TRACY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="06:22" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="06:11" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="GOOD" type="3PTR" vscore="3" hscore="13" side="left">
+      </play>
+      <play vh="H" time="06:11" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="05:51" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="05:47" uni="TM" team="Drexel" checkname="TEAM" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="05:33" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="V" time="05:29" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="05:10" uni="22" team="XUL" checkname="SIGURE,LAILA" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="05:03" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="04:51" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="GOOD" type="LAYUP" vscore="3" hscore="15" side="left">
+      </play>
+      <play vh="V" time="04:44" uni="TM" team="XUL" checkname="TEAM" action="TIMEOUT" type="30SEC" side="right">
+      </play>
+      <play vh="V" time="04:44" uni="TM" team="XUL" checkname="TEAM" action="TIMEOUT" type="MEDIA" side="">
+      </play>
+      <play vh="H" time="04:44" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="04:44" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="04:44" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="04:44" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="04:23" uni="22" team="XUL" checkname="SIGURE,LAILA" action="GOOD" type="JUMPER" vscore="5" hscore="15" side="right">
+      </play>
+      <play vh="H" time="04:05" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="GOOD" type="LAYUP" vscore="5" hscore="17" side="left">
+      </play>
+      <play vh="H" time="04:05" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="03:47" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="03:47" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="BLOCK" side="left">
+      </play>
+      <play vh="V" time="03:47" uni="TM" team="XUL" checkname="TEAM" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="03:47" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="03:47" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="03:47" uni="34" team="XUL" checkname="CAGE,KYLA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="03:47" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="03:47" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="03:47" uni="11" team="XUL" checkname="MARTIN,RYLI" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="03:36" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="03:33" uni="11" team="Drexel" checkname="EVANS,DEJA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="03:26" uni="11" team="Drexel" checkname="EVANS,DEJA" action="GOOD" type="JUMPER" vscore="5" hscore="19" side="left">
+      </play>
+      <play vh="V" time="03:09" uni="22" team="XUL" checkname="SIGURE,LAILA" action="GOOD" type="JUMPER" vscore="7" hscore="19" side="right">
+      </play>
+      <play vh="V" time="03:09" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="ASSIST" side="right">
+      </play>
+      <play vh="H" time="02:49" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="GOOD" type="JUMPER" vscore="7" hscore="21" side="left">
+      </play>
+      <play vh="H" time="02:49" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="02:29" uni="22" team="XUL" checkname="SIGURE,LAILA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="02:26" uni="11" team="Drexel" checkname="EVANS,DEJA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="02:21" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="V" time="02:16" uni="22" team="XUL" checkname="SIGURE,LAILA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="02:07" uni="22" team="XUL" checkname="SIGURE,LAILA" action="TURNOVER" side="right">
+      </play>
+      <play vh="V" time="02:07" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="02:07" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="01:37" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="V" time="01:37" uni="TM" team="XUL" checkname="TEAM" action="REBOUND" type="DEADB" side="right">
+      </play>
+      <play vh="H" time="01:37" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:37" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:37" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="01:37" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="01:37" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:37" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="01:20" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="GOOD" type="JUMPER" vscore="9" hscore="21" side="right">
+      </play>
+      <play vh="H" time="00:56" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="TURNOVER" side="left">
+      </play>
+      <play vh="V" time="00:40" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="00:32" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="GOOD" type="3PTR" fastb="Y" vscore="9" hscore="24" side="left">
+      </play>
+      <play vh="H" time="00:32" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="00:12" uni="35" team="XUL" checkname="THOMAS,TRACY" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="00:12" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="STEAL" side="left">
+      </play>
+      <play vh="H" time="00:05" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="GOOD" type="3PTR" vscore="9" hscore="27" side="left">
+      </play>
+      <play vh="H" time="00:05" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="ASSIST" side="left">
+      </play>
+      <clock time="00:00">
+      </clock>
+    </period>
+    <period number="2" time="10:00">
+      <special vh="V" pts_to="0" pts_ch2="2" pts_paint="4" pts_fastb="0" pts_bench="4" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <special vh="H" pts_to="2" pts_ch2="7" pts_paint="8" pts_fastb="2" pts_bench="15" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <summary vh="V" fgm="4" fga="17" fgm3="0" fga3="10" ftm="0" fta="0" blk="1" stl="1" ast="1" oreb="1" dreb="5" treb="8" pf="4" tf="0" to="1">
+      </summary>
+      <summary vh="H" fgm="7" fga="17" fgm3="1" fga3="9" ftm="4" fta="4" blk="0" stl="1" ast="4" oreb="3" dreb="11" treb="15" pf="1" tf="0" to="1">
+      </summary>
+      <play vh="H" time="10:00" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="10:00" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="10:00" uni="35" team="XUL" checkname="THOMAS,TRACY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="10:00" uni="10" team="XUL" checkname="BLACK,FATIMA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="10:00" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="09:49" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="09:44" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="09:34" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="GOOD" type="3PTR" vscore="9" hscore="30" side="left">
+      </play>
+      <play vh="H" time="09:34" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="09:19" uni="22" team="XUL" checkname="SIGURE,LAILA" action="GOOD" type="JUMPER" vscore="11" hscore="30" side="right">
+      </play>
+      <play vh="V" time="09:19" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="ASSIST" side="right">
+      </play>
+      <play vh="H" time="08:49" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="08:49" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="08:49" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="GOOD" type="JUMPER" vscore="11" hscore="32" side="left">
+      </play>
+      <play vh="H" time="08:49" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="08:27" uni="22" team="XUL" checkname="SIGURE,LAILA" action="GOOD" type="JUMPER" vscore="13" hscore="32" side="right">
+      </play>
+      <play vh="H" time="08:11" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="V" time="08:07" uni="22" team="XUL" checkname="SIGURE,LAILA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="08:02" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="07:58" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="07:48" uni="11" team="XUL" checkname="MARTIN,RYLI" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="07:48" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="GOOD" type="FT" vscore="13" hscore="33" side="left">
+      </play>
+      <play vh="H" time="07:48" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="GOOD" type="FT" vscore="13" hscore="34" side="left">
+      </play>
+      <play vh="H" time="07:48" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="07:48" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="07:33" uni="11" team="XUL" checkname="MARTIN,RYLI" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="07:31" uni="TM" team="XUL" checkname="TEAM" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="V" time="07:29" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="GOOD" type="LAYUP" vscore="15" hscore="34" side="right">
+      </play>
+      <play vh="V" time="07:07" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="07:07" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="07:07" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="07:07" uni="10" team="XUL" checkname="BLACK,FATIMA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="07:07" uni="35" team="XUL" checkname="THOMAS,TRACY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="07:05" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="GOOD" type="JUMPER" vscore="15" hscore="36" side="left">
+      </play>
+      <play vh="H" time="07:05" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="06:53" uni="11" team="XUL" checkname="MARTIN,RYLI" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="06:50" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="06:22" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="V" time="06:20" uni="TM" team="XUL" checkname="TEAM" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="06:20" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="06:20" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="06:20" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="06:20" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="06:04" uni="22" team="XUL" checkname="SIGURE,LAILA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="06:00" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="05:53" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="V" time="05:50" uni="11" team="XUL" checkname="MARTIN,RYLI" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="05:40" uni="11" team="XUL" checkname="MARTIN,RYLI" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="05:35" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="05:18" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="V" time="05:14" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="05:00" uni="11" team="XUL" checkname="MARTIN,RYLI" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="04:57" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="04:46" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="04:43" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="04:41" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="GOOD" type="JUMPER" vscore="15" hscore="38" side="left">
+      </play>
+      <play vh="V" time="04:14" uni="35" team="XUL" checkname="THOMAS,TRACY" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="04:10" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="03:58" uni="TM" team="XUL" checkname="TEAM" action="TIMEOUT" type="MEDIA" side="">
+      </play>
+      <play vh="H" time="03:58" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="03:58" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="03:58" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="03:58" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="03:58" uni="11" team="XUL" checkname="MARTIN,RYLI" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="03:58" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="03:58" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="03:58" uni="35" team="XUL" checkname="THOMAS,TRACY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="03:58" uni="10" team="XUL" checkname="BLACK,FATIMA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="03:58" uni="12" team="XUL" checkname="HARRIS,TAYLOR" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="03:58" uni="23" team="XUL" checkname="MORRISON,GABRIELLE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="03:58" uni="34" team="XUL" checkname="CAGE,KYLA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="03:43" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="TURNOVER" side="left">
+      </play>
+      <play vh="V" time="03:43" uni="12" team="XUL" checkname="HARRIS,TAYLOR" action="STEAL" side="right">
+      </play>
+      <play vh="V" time="03:25" uni="12" team="XUL" checkname="HARRIS,TAYLOR" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="03:19" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="03:08" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="V" time="03:06" uni="10" team="XUL" checkname="BLACK,FATIMA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="03:06" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="FOUL" side="left">
+      </play>
+      <play vh="V" time="02:43" uni="12" team="XUL" checkname="HARRIS,TAYLOR" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="02:43" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="STEAL" side="left">
+      </play>
+      <play vh="H" time="02:39" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="GOOD" type="LAYUP" fastb="Y" vscore="15" hscore="40" side="left">
+      </play>
+      <play vh="V" time="02:13" uni="10" team="XUL" checkname="BLACK,FATIMA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="02:08" uni="34" team="XUL" checkname="CAGE,KYLA" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="V" time="02:06" uni="12" team="XUL" checkname="HARRIS,TAYLOR" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="02:02" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="01:48" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="01:45" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="01:45" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="GOOD" type="TIPIN" vscore="15" hscore="42" side="left">
+      </play>
+      <play vh="V" time="01:45" uni="12" team="XUL" checkname="HARRIS,TAYLOR" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="01:45" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:45" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:45" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:45" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="01:45" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="01:45" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="01:45" uni="12" team="XUL" checkname="HARRIS,TAYLOR" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="01:45" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="01:45" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="GOOD" type="FT" vscore="15" hscore="43" side="left">
+      </play>
+      <play vh="V" time="01:24" uni="10" team="XUL" checkname="BLACK,FATIMA" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="01:21" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="01:03" uni="11" team="Drexel" checkname="EVANS,DEJA" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="V" time="01:03" uni="10" team="XUL" checkname="BLACK,FATIMA" action="BLOCK" side="right">
+      </play>
+      <play vh="V" time="00:58" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="00:49" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="GOOD" type="JUMPER" vscore="17" hscore="43" side="right">
+      </play>
+      <play vh="H" time="00:25" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="GOOD" type="LAYUP" vscore="17" hscore="45" side="left">
+      </play>
+      <play vh="H" time="00:25" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="00:25" uni="34" team="XUL" checkname="CAGE,KYLA" action="FOUL" side="right">
+      </play>
+      <play vh="V" time="00:25" uni="34" team="XUL" checkname="CAGE,KYLA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="00:25" uni="21" team="XUL" checkname="ALAMILLO,REINA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="00:25" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="GOOD" type="FT" vscore="17" hscore="46" side="left">
+      </play>
+      <play vh="H" time="00:25" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="00:25" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="00:10" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="00:05" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="00:00" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="00:00" uni="TM" team="Drexel" checkname="TEAM" action="REBOUND" type="OFF" side="left">
+      </play>
+      <clock time="00:00">
+      </clock>
+    </period>
+    <period number="3" time="10:00">
+      <special vh="V" pts_to="0" pts_ch2="0" pts_paint="2" pts_fastb="0" pts_bench="2" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <special vh="H" pts_to="2" pts_ch2="0" pts_paint="6" pts_fastb="0" pts_bench="4" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <summary vh="V" fgm="1" fga="10" fgm3="0" fga3="3" ftm="4" fta="4" blk="2" stl="0" ast="0" oreb="0" dreb="9" treb="10" pf="4" tf="0" to="3">
+      </summary>
+      <summary vh="H" fgm="4" fga="18" fgm3="1" fga3="10" ftm="4" fta="5" blk="0" stl="1" ast="3" oreb="3" dreb="7" treb="14" pf="3" tf="0" to="0">
+      </summary>
+      <play vh="H" time="10:00" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="10:00" uni="21" team="XUL" checkname="ALAMILLO,REINA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="23" team="XUL" checkname="MORRISON,GABRIELLE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="11" team="XUL" checkname="MARTIN,RYLI" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="09:36" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="09:22" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="09:16" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="09:13" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="09:10" uni="10" team="XUL" checkname="BLACK,FATIMA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="09:03" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="08:59" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="08:44" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="08:41" uni="TM" team="Drexel" checkname="TEAM" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="V" time="08:39" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="08:39" uni="34" team="XUL" checkname="CAGE,KYLA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="08:32" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="08:28" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="08:11" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="08:08" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="08:03" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="07:59" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="07:46" uni="11" team="XUL" checkname="MARTIN,RYLI" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="07:42" uni="11" team="Drexel" checkname="EVANS,DEJA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="07:27" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="07:23" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="07:11" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="07:07" uni="34" team="XUL" checkname="CAGE,KYLA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="07:00" uni="34" team="XUL" checkname="CAGE,KYLA" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="06:56" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="06:39" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="06:35" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="06:14" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="06:14" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="06:14" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="06:14" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="06:14" uni="10" team="XUL" checkname="BLACK,FATIMA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="06:14" uni="11" team="XUL" checkname="MARTIN,RYLI" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="06:14" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="06:14" uni="35" team="XUL" checkname="THOMAS,TRACY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="06:14" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="06:14" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="06:13" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="FOUL" side="right">
+      </play>
+      <play vh="V" time="06:13" uni="35" team="XUL" checkname="THOMAS,TRACY" action="GOOD" type="FT" vscore="18" hscore="46" side="left">
+      </play>
+      <play vh="V" time="06:13" uni="35" team="XUL" checkname="THOMAS,TRACY" action="GOOD" type="FT" vscore="19" hscore="46" side="left">
+      </play>
+      <play vh="H" time="05:49" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="GOOD" type="3PTR" vscore="19" hscore="49" side="right">
+      </play>
+      <play vh="H" time="05:49" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="05:20" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="05:16" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="04:59" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="04:55" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="04:49" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="04:45" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="04:30" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="04:27" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="04:21" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="04:16" uni="22" team="XUL" checkname="SIGURE,LAILA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="04:05" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="04:02" uni="TM" team="Drexel" checkname="TEAM" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="04:02" uni="TM" team="XUL" checkname="TEAM" action="TIMEOUT" type="MEDIA" side="">
+      </play>
+      <play vh="H" time="04:02" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="04:02" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="04:02" uni="34" team="XUL" checkname="CAGE,KYLA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="04:02" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="03:35" uni="22" team="XUL" checkname="SIGURE,LAILA" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="03:35" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="GOOD" type="FT" vscore="19" hscore="50" side="right">
+      </play>
+      <play vh="H" time="03:35" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="GOOD" type="FT" vscore="19" hscore="51" side="right">
+      </play>
+      <play vh="V" time="03:23" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="03:20" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="02:57" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="GOOD" type="LAYUP" vscore="19" hscore="53" side="right">
+      </play>
+      <play vh="H" time="02:57" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="02:57" uni="22" team="XUL" checkname="SIGURE,LAILA" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="02:57" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="MISS" type="FT" side="right">
+      </play>
+      <play vh="V" time="02:55" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="02:38" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="02:38" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="02:38" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="02:35" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="02:35" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="STEAL" side="right">
+      </play>
+      <play vh="H" time="02:32" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="V" time="02:32" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="BLOCK" side="left">
+      </play>
+      <play vh="H" time="02:32" uni="TM" team="Drexel" checkname="TEAM" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="02:26" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="02:23" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="02:17" uni="22" team="XUL" checkname="SIGURE,LAILA" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="02:15" uni="TM" team="Drexel" checkname="TEAM" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="02:04" uni="11" team="Drexel" checkname="EVANS,DEJA" action="GOOD" type="LAYUP" vscore="19" hscore="55" side="right">
+      </play>
+      <play vh="H" time="02:04" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="01:51" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="FOUL" side="left">
+      </play>
+      <play vh="V" time="01:51" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="01:51" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="01:51" uni="33" team="Drexel" checkname="JONES,EMILEE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="01:51" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="01:51" uni="11" team="XUL" checkname="MARTIN,RYLI" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="01:32" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="GOOD" type="LAYUP" vscore="19" hscore="57" side="right">
+      </play>
+      <play vh="H" time="01:03" uni="33" team="Drexel" checkname="JONES,EMILEE" action="FOUL" side="right">
+      </play>
+      <play vh="V" time="01:03" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="GOOD" type="FT" vscore="20" hscore="57" side="left">
+      </play>
+      <play vh="V" time="01:03" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="GOOD" type="FT" vscore="21" hscore="57" side="left">
+      </play>
+      <play vh="V" time="00:38" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="00:38" uni="33" team="Drexel" checkname="JONES,EMILEE" action="GOOD" type="FT" vscore="21" hscore="58" side="right">
+      </play>
+      <play vh="H" time="00:38" uni="33" team="Drexel" checkname="JONES,EMILEE" action="GOOD" type="FT" vscore="21" hscore="59" side="right">
+      </play>
+      <play vh="V" time="00:14" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="GOOD" type="LAYUP" vscore="23" hscore="59" side="left">
+      </play>
+      <play vh="H" time="00:01" uni="33" team="Drexel" checkname="JONES,EMILEE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="00:01" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="BLOCK" side="left">
+      </play>
+      <play vh="V" time="00:00" uni="TM" team="XUL" checkname="TEAM" action="REBOUND" type="DEF" side="left">
+      </play>
+      <clock time="00:00">
+      </clock>
+    </period>
+    <period number="4" time="10:00">
+      <special vh="V" pts_to="0" pts_ch2="0" pts_paint="6" pts_fastb="0" pts_bench="0" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <special vh="H" pts_to="4" pts_ch2="8" pts_paint="14" pts_fastb="6" pts_bench="17" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <summary vh="V" fgm="5" fga="11" fgm3="2" fga3="3" ftm="2" fta="2" blk="2" stl="1" ast="3" oreb="0" dreb="4" treb="4" pf="1" tf="0" to="3">
+      </summary>
+      <summary vh="H" fgm="9" fga="17" fgm3="2" fga3="4" ftm="0" fta="2" blk="1" stl="3" ast="2" oreb="5" dreb="5" treb="11" pf="2" tf="0" to="2">
+      </summary>
+      <play vh="H" time="10:00" uni="3" team="Drexel" checkname="BAKER,AMARIS" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="10:00" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="10:00" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="25" team="Drexel" checkname="GRAVLEY,IRIONA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="11" team="Drexel" checkname="EVANS,DEJA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="09:31" uni="35" team="XUL" checkname="THOMAS,TRACY" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="09:31" uni="25" team="Drexel" checkname="GRAVLEY,IRIONA" action="MISS" type="FT" side="right">
+      </play>
+      <play vh="H" time="09:31" uni="TM" team="Drexel" checkname="TEAM" action="REBOUND" type="DEADB" side="right">
+      </play>
+      <play vh="H" time="09:31" uni="25" team="Drexel" checkname="GRAVLEY,IRIONA" action="MISS" type="FT" side="right">
+      </play>
+      <play vh="V" time="09:30" uni="22" team="XUL" checkname="SIGURE,LAILA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="09:16" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="09:11" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="09:05" uni="33" team="Drexel" checkname="JONES,EMILEE" action="GOOD" type="3PTR" vscore="23" hscore="62" side="right">
+      </play>
+      <play vh="V" time="08:53" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="08:53" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="08:49" uni="25" team="Drexel" checkname="GRAVLEY,IRIONA" action="FOUL" side="right">
+      </play>
+      <play vh="V" time="08:49" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="GOOD" type="FT" vscore="24" hscore="62" side="left">
+      </play>
+      <play vh="V" time="08:49" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="GOOD" type="FT" vscore="25" hscore="62" side="left">
+      </play>
+      <play vh="H" time="08:21" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="08:18" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="08:16" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="GOOD" type="LAYUP" vscore="25" hscore="64" side="right">
+      </play>
+      <play vh="V" time="07:55" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="GOOD" vscore="27" hscore="64" side="left">
+      </play>
+      <play vh="V" time="07:55" uni="35" team="XUL" checkname="THOMAS,TRACY" action="ASSIST" side="left">
+      </play>
+      <play vh="H" time="07:33" uni="33" team="Drexel" checkname="JONES,EMILEE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="07:30" uni="25" team="Drexel" checkname="GRAVLEY,IRIONA" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="07:26" uni="25" team="Drexel" checkname="GRAVLEY,IRIONA" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="07:26" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="BLOCK" side="left">
+      </play>
+      <play vh="V" time="07:20" uni="11" team="XUL" checkname="MARTIN,RYLI" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="07:19" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="07:16" uni="TM" team="Drexel" checkname="TEAM" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="07:15" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="07:15" uni="12" team="Drexel" checkname="O'NEILL,GRACE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="07:15" uni="25" team="Drexel" checkname="GRAVLEY,IRIONA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="07:15" uni="33" team="Drexel" checkname="JONES,EMILEE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="07:15" uni="4" team="Drexel" checkname="MCNEILL,JALYN" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="07:15" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="07:15" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="07:15" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="07:15" uni="35" team="XUL" checkname="THOMAS,TRACY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="07:15" uni="10" team="XUL" checkname="BLACK,FATIMA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="06:42" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="TURNOVER" side="right">
+      </play>
+      <play vh="V" time="06:42" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="STEAL" side="left">
+      </play>
+      <play vh="V" time="06:33" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="06:30" uni="4" team="Drexel" checkname="MCNEILL,JALYN" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="06:22" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="GOOD" type="LAYUP" fastb="Y" vscore="27" hscore="66" side="right">
+      </play>
+      <play vh="H" time="06:22" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="06:11" uni="TM" team="XUL" checkname="TEAM" action="TIMEOUT" type="30SEC" side="left">
+      </play>
+      <play vh="V" time="06:11" uni="TM" team="XUL" checkname="TEAM" action="TIMEOUT" type="MEDIA" side="">
+      </play>
+      <play vh="H" time="06:11" uni="55" team="Drexel" checkname="LAVIN,MOLY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="06:11" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="06:11" uni="11" team="XUL" checkname="MARTIN,RYLI" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="06:11" uni="14" team="XUL" checkname="KATEMBO,FATIMA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="06:11" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="06:11" uni="34" team="XUL" checkname="CAGE,KYLA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="05:52" uni="10" team="XUL" checkname="BLACK,FATIMA" action="GOOD" type="LAYUP" vscore="29" hscore="66" side="left">
+      </play>
+      <play vh="H" time="05:31" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="05:31" uni="10" team="XUL" checkname="BLACK,FATIMA" action="BLOCK" side="left">
+      </play>
+      <play vh="V" time="05:27" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="05:10" uni="10" team="XUL" checkname="BLACK,FATIMA" action="GOOD" type="3PTR" vscore="32" hscore="66" side="left">
+      </play>
+      <play vh="V" time="05:10" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="ASSIST" side="left">
+      </play>
+      <play vh="H" time="04:36" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="V" time="04:34" uni="34" team="XUL" checkname="CAGE,KYLA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="04:24" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="GOOD" type="LAYUP" vscore="34" hscore="66" side="left">
+      </play>
+      <play vh="H" time="04:06" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="GOOD" type="3PTR" vscore="34" hscore="69" side="right">
+      </play>
+      <play vh="H" time="04:06" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="03:52" uni="22" team="XUL" checkname="SIGURE,LAILA" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="03:52" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="BLOCK" side="right">
+      </play>
+      <play vh="H" time="03:48" uni="4" team="Drexel" checkname="MCNEILL,JALYN" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="03:47" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="GOOD" type="LAYUP" fastb="Y" vscore="34" hscore="71" side="right">
+      </play>
+      <play vh="V" time="03:20" uni="10" team="XUL" checkname="BLACK,FATIMA" action="GOOD" type="3PTR" vscore="37" hscore="71" side="left">
+      </play>
+      <play vh="V" time="03:20" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="ASSIST" side="left">
+      </play>
+      <play vh="H" time="02:53" uni="TM" team="Drexel" checkname="TEAM" action="TIMEOUT" type="30SEC" side="right">
+      </play>
+      <play vh="V" time="02:53" uni="TM" team="XUL" checkname="TEAM" action="TIMEOUT" type="MEDIA" side="">
+      </play>
+      <play vh="H" time="02:53" uni="10" team="Drexel" checkname="MCGURK,LAINE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="02:53" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="02:53" uni="22" team="XUL" checkname="SIGURE,LAILA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="02:53" uni="32" team="XUL" checkname="BLANTON,ALICIA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="02:53" uni="12" team="XUL" checkname="HARRIS,TAYLOR" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="02:53" uni="23" team="XUL" checkname="MORRISON,GABRIELLE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="02:53" uni="23" team="Drexel" checkname="WATKINS,BRIA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="02:53" uni="33" team="Drexel" checkname="JONES,EMILEE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="02:48" uni="4" team="Drexel" checkname="MCNEILL,JALYN" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="02:43" uni="33" team="Drexel" checkname="JONES,EMILEE" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="02:43" uni="33" team="Drexel" checkname="JONES,EMILEE" action="GOOD" type="TIPIN" vscore="37" hscore="73" side="right">
+      </play>
+      <play vh="V" time="02:23" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="02:23" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="STEAL" side="right">
+      </play>
+      <play vh="H" time="02:04" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="TURNOVER" side="right">
+      </play>
+      <play vh="V" time="02:00" uni="4" team="XUL" checkname="TILLISON,TIARRA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="02:00" uni="34" team="XUL" checkname="CAGE,KYLA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="02:00" uni="21" team="XUL" checkname="ALAMILLO,REINA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="02:00" uni="24" team="XUL" checkname="JAMES,PEBBLES" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="01:56" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="01:56" uni="20" team="Drexel" checkname="RULLO,MOLLY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="01:56" uni="25" team="Drexel" checkname="GRAVLEY,IRIONA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="01:49" uni="23" team="XUL" checkname="MORRISON,GABRIELLE" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="01:49" uni="33" team="Drexel" checkname="JONES,EMILEE" action="STEAL" side="right">
+      </play>
+      <play vh="H" time="01:45" uni="33" team="Drexel" checkname="JONES,EMILEE" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="01:41" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="01:41" uni="8" team="Drexel" checkname="GARCIA ROIG,JULIA" action="GOOD" type="TIPIN" vscore="37" hscore="75" side="right">
+      </play>
+      <play vh="V" time="01:15" uni="10" team="XUL" checkname="BLACK,FATIMA" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="01:11" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="00:53" uni="4" team="Drexel" checkname="MCNEILL,JALYN" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="00:48" uni="25" team="Drexel" checkname="GRAVLEY,IRIONA" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="00:43" uni="4" team="Drexel" checkname="MCNEILL,JALYN" action="GOOD" type="LAYUP" vscore="37" hscore="77" side="right">
+      </play>
+      <play vh="V" time="00:31" uni="23" team="XUL" checkname="MORRISON,GABRIELLE" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="00:31" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="STEAL" side="right">
+      </play>
+      <play vh="H" time="00:25" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="GOOD" type="LAYUP" fastb="Y" vscore="37" hscore="79" side="right">
+      </play>
+      <play vh="V" time="00:01" uni="12" team="XUL" checkname="HARRIS,TAYLOR" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="00:00" uni="2" team="Drexel" checkname="WATKINS,MARIAH" action="REBOUND" type="DEF" side="right">
+      </play>
+    </period>
+  </plays>
+</bbgame>

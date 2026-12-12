@@ -1,0 +1,5 @@
+TeamAbbv, StyleName, LogoPath, Color1, Color2, Color3
+DRXL, Default, src/main/resources/images/drexel.png, #F8B800, #002D62, #FFFFFF
+ELON, Default, src/main/resources/images/elon.png, #B31B1B, #FFFFFF, #000000
+DRXL, Pinkout, src/main/resources/images/drexel.png, #f800d7, #002D62, #FFFFFF
+STBK, Default, src/main/resources/images/stonybrook.png, #005DAA, #FFFFFF, #000000

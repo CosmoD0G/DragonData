@@ -1,0 +1,523 @@
+{
+  "teams" : [ {
+    "info" : {
+      "Abbv" : "DRXL",
+      "School" : " Drexel",
+      "Name" : " Dragons",
+      "City" : " Philadelphia PA",
+      "Conference" : " CAA",
+      "Website" : " drexel.edu"
+    },
+    "styles" : [ {
+      "StyleName" : " Default",
+      "LogoPath" : " src/main/resources/images/drexel.png",
+      "Color1" : " #F8B800",
+      "Color2" : " #002D62",
+      "Color3" : " #FFFFFF"
+    }, {
+      "StyleName" : " Pinkout",
+      "LogoPath" : " src/main/resources/images/drexel.png",
+      "Color1" : " #f800d7",
+      "Color2" : " #002D62",
+      "Color3" : " #FFFFFF"
+    } ],
+    "players" : [ {
+      "number" : "0",
+      "name" : "Miley Malcolm",
+      "position" : "F",
+      "height" : "6'2\"",
+      "year" : "Freshman",
+      "hometown" : "Indian Trail NC",
+      "major" : "",
+      "headshotPath" : ""
+    }, {
+      "number" : "2",
+      "name" : "Mariah Watkins",
+      "position" : "G/F",
+      "height" : "6'0\"",
+      "year" : "Junior",
+      "hometown" : "Rochester NY",
+      "major" : "Health Science",
+      "headshotPath" : ""
+    }, {
+      "number" : "3",
+      "name" : "Ava Fajardo",
+      "position" : "G",
+      "height" : "5'5\"",
+      "year" : "Freshman",
+      "hometown" : "Randolph NJ",
+      "major" : "Psychology",
+      "headshotPath" : ""
+    }, {
+      "number" : "5",
+      "name" : "Emma Montanari",
+      "position" : "G",
+      "height" : "5'9\"",
+      "year" : "Freshman",
+      "hometown" : "Charlotte NC",
+      "major" : "Business",
+      "headshotPath" : ""
+    }, {
+      "number" : "7",
+      "name" : "Meliah Van-Otoo",
+      "position" : "G",
+      "height" : "5'4\"",
+      "year" : "Graduate",
+      "hometown" : "Drexel Hill PA",
+      "major" : "",
+      "headshotPath" : ""
+    }, {
+      "number" : "8",
+      "name" : "Julia Garcia Roig",
+      "position" : "G",
+      "height" : "5'7\"",
+      "year" : "Senior",
+      "hometown" : "Barcelona Spain",
+      "major" : "Biomedical Sciences",
+      "headshotPath" : ""
+    }, {
+      "number" : "10",
+      "name" : "Laine McGurk",
+      "position" : "G",
+      "height" : "5'10\"",
+      "year" : "Senior",
+      "hometown" : "West Chester PA",
+      "major" : "Marketing",
+      "headshotPath" : ""
+    }, {
+      "number" : "20",
+      "name" : "Molly Rullo",
+      "position" : "G",
+      "height" : "5'11\"",
+      "year" : "Sophomore",
+      "hometown" : "Drexel Hill PA",
+      "major" : "Business",
+      "headshotPath" : ""
+    }, {
+      "number" : "23",
+      "name" : "Bria Watkins",
+      "position" : "G/F",
+      "height" : "6'0\"",
+      "year" : "Sophomore",
+      "hometown" : "Rochester NY",
+      "major" : "Early Childhood Education",
+      "headshotPath" : ""
+    }, {
+      "number" : "24",
+      "name" : "Aisha Dabo",
+      "position" : "F",
+      "height" : "6'2\"",
+      "year" : "Graduate",
+      "hometown" : "Queens NY",
+      "major" : "Infection Control and Prevention",
+      "headshotPath" : ""
+    }, {
+      "number" : "31",
+      "name" : "Megan Rullo",
+      "position" : "G",
+      "height" : "5'8\"",
+      "year" : "Freshman",
+      "hometown" : "Drexel Hill PA",
+      "major" : "Business",
+      "headshotPath" : ""
+    }, {
+      "number" : "33",
+      "name" : "Emilee Jones",
+      "position" : "G/F",
+      "height" : "5'10\"",
+      "year" : "Junior",
+      "hometown" : "Grand Prairie TX",
+      "major" : "Health Science",
+      "headshotPath" : ""
+    }, {
+      "number" : "55",
+      "name" : "Molly Lavin",
+      "position" : "F",
+      "height" : "6'2\"",
+      "year" : "Graduate",
+      "hometown" : "London England",
+      "major" : "",
+      "headshotPath" : ""
+    } ]
+  }, {
+    "info" : {
+      "Abbv" : "ELON",
+      "School" : " Elon",
+      "Name" : " Phoenix",
+      "City" : " Elon NC",
+      "Conference" : " CAA",
+      "Website" : " elon.edu"
+    },
+    "styles" : [ {
+      "StyleName" : " Default",
+      "LogoPath" : " src/main/resources/images/elon.png",
+      "Color1" : " #B31B1B",
+      "Color2" : " #FFFFFF",
+      "Color3" : " #000000"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "TCU",
+      "School" : " Texas Christian",
+      "Name" : " Horned Frogs",
+      "City" : " Fort Worth TX",
+      "Conference" : " Big 12",
+      "Website" : " tcu.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "ACU",
+      "School" : " Abilene Christian",
+      "Name" : " Wildcats",
+      "City" : " Abilene TX",
+      "Conference" : " WAC",
+      "Website" : " acu.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "DUKE",
+      "School" : " Duke",
+      "Name" : " Blue Devils",
+      "City" : " Durham NC",
+      "Conference" : " ACC",
+      "Website" : " duke.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "UNC",
+      "School" : " North Carolina",
+      "Name" : " Tar Heels",
+      "City" : " Chapel Hill NC",
+      "Conference" : " ACC",
+      "Website" : " unc.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "ARC",
+      "School" : " Arcadia",
+      "Name" : " Knights",
+      "City" : " Glenside PA",
+      "Conference" : " NCAA DIII",
+      "Website" : " arcadia.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "CAI",
+      "School" : " Cairn",
+      "Name" : " Highlanders",
+      "City" : " Langhorne PA",
+      "Conference" : " NCAA DIII",
+      "Website" : " cairn.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "DLV",
+      "School" : " Delaware Valley",
+      "Name" : " Aggies",
+      "City" : " Doylestown PA",
+      "Conference" : " NCAA DIII",
+      "Website" : " delval.edu"
+    },
+    "styles" : [ ],
+    "players" : [ {
+      "number" : "4",
+      "name" : "Whitney Evans",
+      "position" : "G",
+      "height" : "5'4\"",
+      "year" : "Junior",
+      "hometown" : "West Chester PA",
+      "major" : "Business Administration",
+      "headshotPath" : ""
+    }, {
+      "number" : "10",
+      "name" : "Payton Witman",
+      "position" : "C",
+      "height" : "6'0\"",
+      "year" : "Senior",
+      "hometown" : "Reading PA",
+      "major" : "Animal Science",
+      "headshotPath" : ""
+    }, {
+      "number" : "11",
+      "name" : "Layla Sweatte",
+      "position" : "G",
+      "height" : "5'8\"",
+      "year" : "Junior",
+      "hometown" : "Allentown PA",
+      "major" : "Business Administration",
+      "headshotPath" : ""
+    }, {
+      "number" : "12",
+      "name" : "Nadia Seiders",
+      "position" : "G",
+      "height" : "5'7\"",
+      "year" : "Sophomore",
+      "hometown" : "Mechanicsburg PA",
+      "major" : "Business Administration",
+      "headshotPath" : ""
+    }, {
+      "number" : "13",
+      "name" : "Alexis Lease-Springer",
+      "position" : "G",
+      "height" : "5'6\"",
+      "year" : "Sophomore",
+      "hometown" : "South Brunswick NJ",
+      "major" : "Biology",
+      "headshotPath" : ""
+    }, {
+      "number" : "20",
+      "name" : "Ava Irizarry",
+      "position" : "G",
+      "height" : "5'6\"",
+      "year" : "Junior",
+      "hometown" : "Langhorne PA",
+      "major" : "Conservation and Wildlife Management",
+      "headshotPath" : ""
+    }, {
+      "number" : "21",
+      "name" : "Haley Dickson",
+      "position" : "G",
+      "height" : "5'7\"",
+      "year" : "Freshman",
+      "hometown" : "Southampton PA",
+      "major" : "Education (Secondary Education)",
+      "headshotPath" : ""
+    }, {
+      "number" : "22",
+      "name" : "Emma Miller",
+      "position" : "C",
+      "height" : "6'1\"",
+      "year" : "Sophomore",
+      "hometown" : "Millersburg PA",
+      "major" : "Criminal Justice",
+      "headshotPath" : ""
+    }, {
+      "number" : "23",
+      "name" : "Julianna Harris",
+      "position" : "F",
+      "height" : "5'10\"",
+      "year" : "Senior",
+      "hometown" : "North East MD",
+      "major" : "Biology",
+      "headshotPath" : ""
+    }, {
+      "number" : "24",
+      "name" : "Jayla Rivera",
+      "position" : "G/F",
+      "height" : "5'7\"",
+      "year" : "Senior",
+      "hometown" : "Lancaster PA",
+      "major" : "Business Administration",
+      "headshotPath" : ""
+    }, {
+      "number" : "31",
+      "name" : "Mary Palazzo",
+      "position" : "C",
+      "height" : "5'10\"",
+      "year" : "Senior",
+      "hometown" : "Oradell NJ",
+      "major" : "Conservation and Wildlife Management",
+      "headshotPath" : ""
+    }, {
+      "number" : "32",
+      "name" : "Elizabeth Oresto",
+      "position" : "G",
+      "height" : "5'6\"",
+      "year" : "Senior",
+      "hometown" : "Monroe Township NJ",
+      "major" : "Small Animal Science",
+      "headshotPath" : ""
+    }, {
+      "number" : "33",
+      "name" : "Cameron Ross",
+      "position" : "G",
+      "height" : "5'3\"",
+      "year" : "Freshman",
+      "hometown" : "Upper Darby PA",
+      "major" : "Business Administration",
+      "headshotPath" : ""
+    }, {
+      "number" : "44",
+      "name" : "Isabella Ciccotelli",
+      "position" : "F",
+      "height" : "5'8\"",
+      "year" : "Sophomore",
+      "hometown" : "Clark NJ",
+      "major" : "Business Administration",
+      "headshotPath" : ""
+    } ]
+  }, {
+    "info" : {
+      "Abbv" : "TOW",
+      "School" : " Towson",
+      "Name" : " Tigers",
+      "City" : " Towson MD",
+      "Conference" : " CAA",
+      "Website" : " towson.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "NJIT",
+      "School" : " New Jersey Institute of Technology",
+      "Name" : " Highlanders",
+      "City" : " Newark NJ",
+      "Conference" : " America East",
+      "Website" : " njit.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "PENN",
+      "School" : " University of Pennsylvania",
+      "Name" : " Quakers",
+      "City" : " Philadelphia PA",
+      "Conference" : " Ivy League",
+      "Website" : " upenn.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "PSU",
+      "School" : " Penn State",
+      "Name" : " Nittany Lions",
+      "City" : " University Park PA",
+      "Conference" : " Big Ten",
+      "Website" : " psu.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "STBK",
+      "School" : " Stony Brook",
+      "Name" : " Seawolves",
+      "City" : " Stony Brook NY",
+      "Conference" : " America East",
+      "Website" : " stonybrook.edu"
+    },
+    "styles" : [ {
+      "StyleName" : " Default",
+      "LogoPath" : " src/main/resources/images/stonybrook.png",
+      "Color1" : " #005DAA",
+      "Color2" : " #FFFFFF",
+      "Color3" : " #000000"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "BUFF",
+      "School" : " Buffalo",
+      "Name" : " Bulls",
+      "City" : " Buffalo NY",
+      "Conference" : " MAC",
+      "Website" : " buffalo.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "NORF",
+      "School" : " Norfolk State",
+      "Name" : " Spartans",
+      "City" : " Norfolk VA",
+      "Conference" : " MEAC",
+      "Website" : " nsu.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "COFC",
+      "School" : " Charleston",
+      "Name" : " Cougars",
+      "City" : " Charleston SC",
+      "Conference" : " CAA",
+      "Website" : " cofc.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "NE",
+      "School" : " Northeastern",
+      "Name" : " Huskies",
+      "City" : " Boston MA",
+      "Conference" : " CAA",
+      "Website" : " northeastern.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "NCAT",
+      "School" : " North Carolina A&T",
+      "Name" : " Aggies",
+      "City" : " Greensboro NC",
+      "Conference" : " MEAC",
+      "Website" : " ncat.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "MONM",
+      "School" : " Monmouth",
+      "Name" : " Hawks",
+      "City" : " West Long Branch NJ",
+      "Conference" : " CAA",
+      "Website" : " monmouth.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "UNCW",
+      "School" : " North Carolina Wilmington",
+      "Name" : " Seahawks",
+      "City" : " Wilmington NC",
+      "Conference" : " CAA",
+      "Website" : " uncw.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "WM",
+      "School" : " William & Mary",
+      "Name" : " Tribe",
+      "City" : " Williamsburg VA",
+      "Conference" : " CAA",
+      "Website" : " wm.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "HOF",
+      "School" : " Hofstra",
+      "Name" : " Pride",
+      "City" : " Hempstead NY",
+      "Conference" : " CAA",
+      "Website" : " hofstra.edu"
+    },
+    "styles" : [ ],
+    "players" : [ ]
+  } ]
+}

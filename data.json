@@ -1,0 +1,4373 @@
+{
+  "teams" : [ {
+    "info" : {
+      "Abbv" : "DRXL",
+      "School" : " Drexel",
+      "Name" : " Dragons",
+      "City" : " Philadelphia PA",
+      "Conference" : " CAA",
+      "Website" : " drexel.edu"
+    },
+    "styles" : [ {
+      "StyleName" : " Default",
+      "LogoPath" : " src/main/resources/images/drexel.png",
+      "Color1" : " #F8B800",
+      "Color2" : " #002D62",
+      "Color3" : " #FFFFFF"
+    }, {
+      "StyleName" : " Pinkout",
+      "LogoPath" : " src/main/resources/images/drexel.png",
+      "Color1" : " #f800d7",
+      "Color2" : " #002D62",
+      "Color3" : " #FFFFFF"
+    } ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "32",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "71",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "7",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "29",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "8",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "11",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "79",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "2",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "7",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "17",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "200",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "6",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "0",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "17",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "32",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "49",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "4",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "0",
+      "season" : "0"
+    } ],
+    "players" : [ {
+      "number" : "0",
+      "name" : "Miley Malcolm",
+      "position" : "F",
+      "height" : "6'2\"",
+      "year" : "Freshman",
+      "hometown" : "Indian Trail NC",
+      "major" : "",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "2",
+      "name" : "Mariah Watkins",
+      "position" : "G/F",
+      "height" : "6'0\"",
+      "year" : "Junior",
+      "hometown" : "Rochester NY",
+      "major" : "Health Science",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "3",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "6",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "18",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "-",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "7",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "8",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "0",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "3",
+      "name" : "Ava Fajardo",
+      "position" : "G",
+      "height" : "5'5\"",
+      "year" : "Freshman",
+      "hometown" : "Randolph NJ",
+      "major" : "Psychology",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "12",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "6",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "9",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "26",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "+",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "5",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "0",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "5",
+      "name" : "Emma Montanari",
+      "position" : "G",
+      "height" : "5'9\"",
+      "year" : "Freshman",
+      "hometown" : "Charlotte NC",
+      "major" : "Business",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "7",
+      "name" : "Meliah Van-Otoo",
+      "position" : "G",
+      "height" : "5'4\"",
+      "year" : "Graduate",
+      "hometown" : "Drexel Hill PA",
+      "major" : "",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "8",
+      "name" : "Julia Garcia Roig",
+      "position" : "G",
+      "height" : "5'7\"",
+      "year" : "Senior",
+      "hometown" : "Barcelona Spain",
+      "major" : "Biomedical Sciences",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "8",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "8",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "27",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "-",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "0",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "10",
+      "name" : "Laine McGurk",
+      "position" : "G",
+      "height" : "5'10\"",
+      "year" : "Senior",
+      "hometown" : "West Chester PA",
+      "major" : "Marketing",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "6",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "12",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "10",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "18",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "27",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "-",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "3",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "3",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "0",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "20",
+      "name" : "Molly Rullo",
+      "position" : "G",
+      "height" : "5'11\"",
+      "year" : "Sophomore",
+      "hometown" : "Drexel Hill PA",
+      "major" : "Business",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "5",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "6",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "15",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "3",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "22",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "+",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "3",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "0",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "23",
+      "name" : "Bria Watkins",
+      "position" : "G/F",
+      "height" : "6'0\"",
+      "year" : "Sophomore",
+      "hometown" : "Rochester NY",
+      "major" : "Early Childhood Education",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "11",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "4",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "0",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "24",
+      "name" : "Aisha Dabo",
+      "position" : "F",
+      "height" : "6'2\"",
+      "year" : "Graduate",
+      "hometown" : "Queens NY",
+      "major" : "Infection Control and Prevention",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "31",
+      "name" : "Megan Rullo",
+      "position" : "G",
+      "height" : "5'8\"",
+      "year" : "Freshman",
+      "hometown" : "Drexel Hill PA",
+      "major" : "Business",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "33",
+      "name" : "Emilee Jones",
+      "position" : "G/F",
+      "height" : "5'10\"",
+      "year" : "Junior",
+      "hometown" : "Grand Prairie TX",
+      "major" : "Health Science",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "5",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "3",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "7",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "7",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "+",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "0",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "55",
+      "name" : "Molly Lavin",
+      "position" : "F",
+      "height" : "6'2\"",
+      "year" : "Graduate",
+      "hometown" : "London England",
+      "major" : "",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "2",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "17",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "-",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "0",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "3",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "3",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "6",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "1",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "0",
+        "season" : "0"
+      } ]
+    } ]
+  }, {
+    "info" : {
+      "Abbv" : "ELON",
+      "School" : " Elon",
+      "Name" : " Phoenix",
+      "City" : " Elon NC",
+      "Conference" : " CAA",
+      "Website" : " elon.edu"
+    },
+    "styles" : [ {
+      "StyleName" : " Default",
+      "LogoPath" : " src/main/resources/images/elon.png",
+      "Color1" : " #B31B1B",
+      "Color2" : " #FFFFFF",
+      "Color3" : " #000000"
+    } ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "TCU",
+      "School" : " Texas Christian",
+      "Name" : " Horned Frogs",
+      "City" : " Fort Worth TX",
+      "Conference" : " Big 12",
+      "Website" : " tcu.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "ACU",
+      "School" : " Abilene Christian",
+      "Name" : " Wildcats",
+      "City" : " Abilene TX",
+      "Conference" : " WAC",
+      "Website" : " acu.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "DUKE",
+      "School" : " Duke",
+      "Name" : " Blue Devils",
+      "City" : " Durham NC",
+      "Conference" : " ACC",
+      "Website" : " duke.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "UNC",
+      "School" : " North Carolina",
+      "Name" : " Tar Heels",
+      "City" : " Chapel Hill NC",
+      "Conference" : " ACC",
+      "Website" : " unc.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "ARC",
+      "School" : " Arcadia",
+      "Name" : " Knights",
+      "City" : " Glenside PA",
+      "Conference" : " NCAA DIII",
+      "Website" : " arcadia.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "CAI",
+      "School" : " Cairn",
+      "Name" : " Highlanders",
+      "City" : " Langhorne PA",
+      "Conference" : " NCAA DIII",
+      "Website" : " cairn.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "DLV",
+      "School" : " Delaware Valley",
+      "Name" : " Aggies",
+      "City" : " Doylestown PA",
+      "Conference" : " NCAA DIII",
+      "Website" : " delval.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ {
+      "number" : "4",
+      "name" : "Whitney Evans",
+      "position" : "G",
+      "height" : "5'4\"",
+      "year" : "Junior",
+      "hometown" : "West Chester PA",
+      "major" : "Business Administration",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "10",
+      "name" : "Payton Witman",
+      "position" : "C",
+      "height" : "6'0\"",
+      "year" : "Senior",
+      "hometown" : "Reading PA",
+      "major" : "Animal Science",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "11",
+      "name" : "Layla Sweatte",
+      "position" : "G",
+      "height" : "5'8\"",
+      "year" : "Junior",
+      "hometown" : "Allentown PA",
+      "major" : "Business Administration",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "12",
+      "name" : "Nadia Seiders",
+      "position" : "G",
+      "height" : "5'7\"",
+      "year" : "Sophomore",
+      "hometown" : "Mechanicsburg PA",
+      "major" : "Business Administration",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "13",
+      "name" : "Alexis Lease-Springer",
+      "position" : "G",
+      "height" : "5'6\"",
+      "year" : "Sophomore",
+      "hometown" : "South Brunswick NJ",
+      "major" : "Biology",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "20",
+      "name" : "Ava Irizarry",
+      "position" : "G",
+      "height" : "5'6\"",
+      "year" : "Junior",
+      "hometown" : "Langhorne PA",
+      "major" : "Conservation and Wildlife Management",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "21",
+      "name" : "Haley Dickson",
+      "position" : "G",
+      "height" : "5'7\"",
+      "year" : "Freshman",
+      "hometown" : "Southampton PA",
+      "major" : "Education (Secondary Education)",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "22",
+      "name" : "Emma Miller",
+      "position" : "C",
+      "height" : "6'1\"",
+      "year" : "Sophomore",
+      "hometown" : "Millersburg PA",
+      "major" : "Criminal Justice",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "23",
+      "name" : "Julianna Harris",
+      "position" : "F",
+      "height" : "5'10\"",
+      "year" : "Senior",
+      "hometown" : "North East MD",
+      "major" : "Biology",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "24",
+      "name" : "Jayla Rivera",
+      "position" : "G/F",
+      "height" : "5'7\"",
+      "year" : "Senior",
+      "hometown" : "Lancaster PA",
+      "major" : "Business Administration",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "31",
+      "name" : "Mary Palazzo",
+      "position" : "C",
+      "height" : "5'10\"",
+      "year" : "Senior",
+      "hometown" : "Oradell NJ",
+      "major" : "Conservation and Wildlife Management",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "32",
+      "name" : "Elizabeth Oresto",
+      "position" : "G",
+      "height" : "5'6\"",
+      "year" : "Senior",
+      "hometown" : "Monroe Township NJ",
+      "major" : "Small Animal Science",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "33",
+      "name" : "Cameron Ross",
+      "position" : "G",
+      "height" : "5'3\"",
+      "year" : "Freshman",
+      "hometown" : "Upper Darby PA",
+      "major" : "Business Administration",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    }, {
+      "number" : "44",
+      "name" : "Isabella Ciccotelli",
+      "position" : "F",
+      "height" : "5'8\"",
+      "year" : "Sophomore",
+      "hometown" : "Clark NJ",
+      "major" : "Business Administration",
+      "headshotPath" : "",
+      "stats" : [ {
+        "statname" : "Field Goals Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Field Goals Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "3-pt FG Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Made",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Free Throws Att",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Points",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Blocks",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Steals",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Assists",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Minutes",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Sec",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Personal Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Technical Fouls",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Offensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Defensive Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Total Rebounds",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "Turnovers",
+        "game" : "error",
+        "season" : "0"
+      }, {
+        "statname" : "DQ",
+        "game" : "error",
+        "season" : "0"
+      } ]
+    } ]
+  }, {
+    "info" : {
+      "Abbv" : "TOW",
+      "School" : " Towson",
+      "Name" : " Tigers",
+      "City" : " Towson MD",
+      "Conference" : " CAA",
+      "Website" : " towson.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "NJIT",
+      "School" : " New Jersey Institute of Technology",
+      "Name" : " Highlanders",
+      "City" : " Newark NJ",
+      "Conference" : " America East",
+      "Website" : " njit.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "PENN",
+      "School" : " University of Pennsylvania",
+      "Name" : " Quakers",
+      "City" : " Philadelphia PA",
+      "Conference" : " Ivy League",
+      "Website" : " upenn.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "PSU",
+      "School" : " Penn State",
+      "Name" : " Nittany Lions",
+      "City" : " University Park PA",
+      "Conference" : " Big Ten",
+      "Website" : " psu.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "STBK",
+      "School" : " Stony Brook",
+      "Name" : " Seawolves",
+      "City" : " Stony Brook NY",
+      "Conference" : " America East",
+      "Website" : " stonybrook.edu"
+    },
+    "styles" : [ {
+      "StyleName" : " Default",
+      "LogoPath" : " src/main/resources/images/stonybrook.png",
+      "Color1" : " #005DAA",
+      "Color2" : " #FFFFFF",
+      "Color3" : " #000000"
+    } ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "BUFF",
+      "School" : " Buffalo",
+      "Name" : " Bulls",
+      "City" : " Buffalo NY",
+      "Conference" : " MAC",
+      "Website" : " buffalo.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "NORF",
+      "School" : " Norfolk State",
+      "Name" : " Spartans",
+      "City" : " Norfolk VA",
+      "Conference" : " MEAC",
+      "Website" : " nsu.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "COFC",
+      "School" : " Charleston",
+      "Name" : " Cougars",
+      "City" : " Charleston SC",
+      "Conference" : " CAA",
+      "Website" : " cofc.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "NE",
+      "School" : " Northeastern",
+      "Name" : " Huskies",
+      "City" : " Boston MA",
+      "Conference" : " CAA",
+      "Website" : " northeastern.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "NCAT",
+      "School" : " North Carolina A&T",
+      "Name" : " Aggies",
+      "City" : " Greensboro NC",
+      "Conference" : " MEAC",
+      "Website" : " ncat.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "MONM",
+      "School" : " Monmouth",
+      "Name" : " Hawks",
+      "City" : " West Long Branch NJ",
+      "Conference" : " CAA",
+      "Website" : " monmouth.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "UNCW",
+      "School" : " North Carolina Wilmington",
+      "Name" : " Seahawks",
+      "City" : " Wilmington NC",
+      "Conference" : " CAA",
+      "Website" : " uncw.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "WM",
+      "School" : " William & Mary",
+      "Name" : " Tribe",
+      "City" : " Williamsburg VA",
+      "Conference" : " CAA",
+      "Website" : " wm.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  }, {
+    "info" : {
+      "Abbv" : "HOF",
+      "School" : " Hofstra",
+      "Name" : " Pride",
+      "City" : " Hempstead NY",
+      "Conference" : " CAA",
+      "Website" : " hofstra.edu"
+    },
+    "styles" : [ ],
+    "stats" : [ {
+      "statname" : "Field Goals Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Field Goals Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "3-pt FG Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Made",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Free Throws Att",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Points",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Blocks",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Steals",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Assists",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Minutes",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Sec",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Personal Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Technical Fouls",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Offensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Defensive Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Total Rebounds",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "Turnovers",
+      "game" : "error",
+      "season" : "0"
+    }, {
+      "statname" : "DQ",
+      "game" : "error",
+      "season" : "0"
+    } ],
+    "players" : [ ]
+  } ]
+}
