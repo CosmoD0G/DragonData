@@ -17,6 +17,7 @@ import java.nio.file.Files;
 import java.nio.file.NoSuchFileException;
 import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.Iterator;
 import java.util.List;
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
@@ -44,13 +45,17 @@ public class  ServerManager {
     private String TeamsFilePath;    // teams data
     private String StaticJSONFilePath;  // static JSON data
     private String LiveJSONFilePath;
+    private String FieldMapsFilePath;
     private Document doc;            // parsed DAC XML document
     private final String scoresUrl;        // ESPN scoreboard
     private String standingsUrl;           // ESPN standings
     private String localStaticFilePath;    // local custom data
     private final List<String> logoCache = new ArrayList<>(); // logos needed for active broadcast
 
-    private final Map<String,JsonNode> teamsMap = new HashMap<>();
+    private final Map<String, JsonNode> teamsMap = new HashMap<>();
+    private final Map<String, JsonNode> jsonPathMap = new HashMap<>();
+    private final Map<String, JsonNode> stylesMap = new HashMap<>();
+    private final Map<String, String> statAbbreviations = new HashMap<>();
 
     public ServerManager() {
         scoresUrl = "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard";
@@ -61,6 +66,7 @@ public class  ServerManager {
         TeamsFilePath = "C:\\dev\\DragonsData\\DragonData\\team_info.csv";
         StaticJSONFilePath = "C:\\dev\\DragonsData\\DragonData\\team_static.json";
         LiveJSONFilePath = "C:\\dev\\DragonsData\\DragonData\\data.json";
+        FieldMapsFilePath = "C:\\dev\\DragonsData\\DragonData\\fieldmaps.json";
         parseDACXMLFile();
         assembleStaticJSONFile("C:\\dev\\DragonsData\\DragonData\\team_static.json");
 
@@ -72,7 +78,7 @@ public class  ServerManager {
             mapTeams();
             System.out.println(getTeam("ABBA"));
         } catch (IOException e) {
-            System.err.println("ERROR: coudl not read from live json file");
+            System.err.println("ERROR: could not initialize JSON mappings: " + e.getMessage());
         }
 
 
@@ -165,20 +171,8 @@ public class  ServerManager {
 
     // master function that processes the GET request and returns a string
     public String createResponse(String request) {
-        List<String> elements = getRequestElements(request);
-
-        int route = -1;
-
-        if (getTeam(elements.get(0)) != null) {
-
-        }
-
-        // if the program was unable to determine a data route, the request was invalid
-        if (route == -1) {
-            return "ERROR";
-        }
-
-        return "";
+        String value = getJsonValue(request);
+        return value == null ? "ERROR" : value;
     }
 
 
@@ -413,6 +407,13 @@ public class  ServerManager {
             mapper.writerWithDefaultPrettyPrinter().writeValue(new File(path), root);
         } catch (IOException e) {
             System.err.println("Could not write " + path + ": " + e.getMessage());
+            return;
+        }
+
+        try {
+            mapTeams();
+        } catch (IOException e) {
+            System.err.println("Could not refresh JSON mappings: " + e.getMessage());
         }
     }
 
@@ -441,16 +442,148 @@ public class  ServerManager {
 
     private void mapTeams() throws IOException {
         File liveFile = new File(LiveJSONFilePath);
-        JsonNode root = new ObjectMapper().readTree(liveFile);
-        for (JsonNode team : root.get("teams")) {
+        JsonNode root = mapper.readTree(liveFile);
+        loadStatAbbreviations();
+        teamsMap.clear();
+        jsonPathMap.clear();
+        stylesMap.clear();
+        indexJsonNode(root, "");
+
+        JsonNode teams = root.path("teams");
+        if (!teams.isArray()) {
+            throw new IOException("Expected an array at 'teams' in " + LiveJSONFilePath);
+        }
+
+        for (JsonNode team : teams) {
             // Values in your file have a leading space (e.g. " Drexel"), so trim
             String abbv = team.at("/info/Abbv").asText().trim().toUpperCase();
+            if (abbv.isEmpty()) {
+                continue;
+            }
             teamsMap.put(abbv, team);
+            indexJsonNode(team, abbv);
+
+            indexStatAliases(team.path("stats"), abbv);
+            indexStatAliases(team.path("stats"), abbv + "/stats");
+
+            JsonNode styles = team.path("styles");
+            if (styles.isArray()) {
+                for (JsonNode style : styles) {
+                    String styleName = style.path("StyleName").asText().trim();
+                    if (!styleName.isEmpty()) {
+                        String stylePath = abbv + "/" + styleName;
+                        stylesMap.put(stylePath, style);
+                        indexJsonNode(style, stylePath);
+                        indexJsonNode(style, abbv + "/styles/" + styleName);
+                    }
+                }
+            }
+
+            // Index players by their jersey number for paths such as DRXL/5/name.
+            JsonNode players = team.path("players");
+            if (players.isArray()) {
+                for (JsonNode player : players) {
+                    String playerNumber = player.path("number").asText().trim();
+                    if (!playerNumber.isEmpty()) {
+                        String playerPath = abbv + "/" + playerNumber;
+                        indexJsonNode(player, playerPath);
+                        indexStatAliases(player.path("stats"), playerPath);
+                    }
+                }
+            }
+        }
+    }
+
+    private void indexStatAliases(JsonNode stats, String path) {
+        if (!stats.isArray()) {
+            return;
+        }
+
+        for (JsonNode stat : stats) {
+            String abbreviation = statAbbreviations.get(stat.path("statname").asText());
+            if (abbreviation != null) {
+                indexJsonNode(stat, path + "/" + abbreviation);
+            }
+        }
+    }
+
+    private void loadStatAbbreviations() throws IOException {
+        JsonNode mappings = mapper.readTree(new File(FieldMapsFilePath));
+        if (mappings == null || !mappings.isObject()) {
+            throw new IOException("Expected an object in " + FieldMapsFilePath);
+        }
+
+        statAbbreviations.clear();
+        Iterator<Map.Entry<String, JsonNode>> entries = mappings.fields();
+        while (entries.hasNext()) {
+            Map.Entry<String, JsonNode> entry = entries.next();
+            if (entry.getKey().isBlank()
+                    || !entry.getValue().isTextual()
+                    || entry.getValue().asText().isBlank()) {
+                throw new IOException("Invalid stat mapping in " + FieldMapsFilePath
+                        + " for '" + entry.getKey() + "'");
+            }
+            statAbbreviations.put(entry.getKey(), entry.getValue().asText());
         }
     }
 
     public JsonNode getTeam(String abbv) {
-        return teamsMap.get(abbv.trim().toUpperCase());
+        return abbv == null ? null : teamsMap.get(abbv.trim().toUpperCase());
+    }
+
+    private void indexJsonNode(JsonNode node, String path) {
+        if (!path.isEmpty()) {
+            jsonPathMap.put(path, node);
+        }
+
+        if (node.isObject()) {
+            node.fields().forEachRemaining(entry -> {
+                String childPath = path.isEmpty()
+                        ? entry.getKey()
+                        : path + "/" + entry.getKey();
+                indexJsonNode(entry.getValue(), childPath);
+            });
+        } else if (node.isArray()) {
+            for (int i = 0; i < node.size(); i++) {
+                String childPath = path.isEmpty()
+                        ? Integer.toString(i)
+                        : path + "/" + i;
+                indexJsonNode(node.get(i), childPath);
+            }
+        }
+    }
+
+    public JsonNode getJsonItem(String path) {
+        if (path == null || path.isBlank()) {
+            return null;
+        }
+
+        List<String> elements = getRequestElements(path);
+        if (elements.isEmpty()) {
+            return null;
+        }
+
+        String requestedPath = String.join("/", elements);
+        JsonNode item = stylesMap.get(requestedPath);
+        if (item == null) {
+            item = jsonPathMap.get(requestedPath);
+        }
+        if (item != null) {
+            return item;
+        }
+
+        elements.set(0, elements.get(0).toUpperCase());
+        requestedPath = String.join("/", elements);
+        item = stylesMap.get(requestedPath);
+        return item == null ? jsonPathMap.get(requestedPath) : item;
+    }
+
+    public String getJsonValue(String path) {
+        JsonNode item = getJsonItem(path);
+        if (item == null) {
+            return null;
+        }
+        return item.isValueNode() ? item.asText() : item.toString();
     }
 
 

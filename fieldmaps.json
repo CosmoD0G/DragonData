@@ -1,0 +1,21 @@
+{
+  "Field Goals Made": "fgm",
+  "Field Goals Att": "fga",
+  "3-pt FG Made": "fgm3",
+  "3-pt FG Att": "fga3",
+  "Free Throws Made": "ftm",
+  "Free Throws Att": "fta",
+  "Total Points": "tp",
+  "Blocks": "blk",
+  "Steals": "stl",
+  "Assists": "ast",
+  "Minutes": "min",
+  "Sec": "sec",
+  "Personal Fouls": "pf",
+  "Technical Fouls": "tf",
+  "Offensive Rebounds": "oreb",
+  "Defensive Rebounds": "dreb",
+  "Total Rebounds": "treb",
+  "Turnovers": "to",
+  "DQ": "dq"
+}

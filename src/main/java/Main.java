@@ -4,9 +4,47 @@ import java.io.IOException;
 import java.io.OutputStream;
 import java.net.InetSocketAddress;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
 
 
 public class Main {
+
+    int port = 8477;
+    
+    public static void printIntro() {
+        System.out.println("\033[H\033[2J");
+        System.out.println("Welcome to DATADRAGON");
+        System.out.println("Version 1.0.0- Latest as of 12-14-2026");
+        System.out.println("For list of commands, type 'help'");
+        System.out.println("Listening on http://localhost:8080");
+    }
+
+    public static void printCommands() {
+        System.out.println("Console Commands:\n");
+        System.out.println("reload");
+        System.out.println("open");
+        System.out.println("path");
+        System.out.println("league");
+        System.out.println("port");
+    }
+
+    public static List<String> getCMDElements(String request) {
+        List<String> result = new ArrayList<>();
+        for (String part : request.split(" ")) {
+            if (!part.isEmpty()) result.add(part);
+        }
+        return result;
+    }
+
+    public static String processCommand(String x) {
+        List<String> elements = getCMDElements(x);
+
+
+        return "";
+    }
+
+
     public static void main(String[] args) throws IOException {
         ServerManager sm = new ServerManager();
 
@@ -44,5 +82,19 @@ public class Main {
 
         server.start();
         System.out.println("Listening on http://localhost:8080");
+
+        boolean isRunning = true;
+
+
+
+
+        //CONSOLE
+
+        printIntro();
+
+        while (isRunning) {
+            // keep the server running
+            System.in.read();
+        }
     }
 }
