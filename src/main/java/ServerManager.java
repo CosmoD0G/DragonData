@@ -19,6 +19,7 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
+import java.util.Locale;
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.ParserConfigurationException;
@@ -462,6 +463,7 @@ public class  ServerManager {
             }
             teamsMap.put(abbv, team);
             indexJsonNode(team, abbv);
+            indexTeamInfoAliases(team.path("info"), abbv);
 
             indexStatAliases(team.path("stats"), abbv);
             indexStatAliases(team.path("stats"), abbv + "/stats");
@@ -492,6 +494,22 @@ public class  ServerManager {
                 }
             }
         }
+    }
+
+    private void indexTeamInfoAliases(JsonNode info, String teamPath) {
+        if (!info.isObject()) {
+            return;
+        }
+
+        info.fields().forEachRemaining(entry -> {
+            String fieldName = entry.getKey().toLowerCase(Locale.ROOT);
+            JsonNode value = entry.getValue();
+            if (value.isTextual()) {
+                value = mapper.getNodeFactory().textNode(value.asText().trim());
+            }
+            indexJsonNode(value, teamPath + "/" + fieldName);
+            indexJsonNode(value, teamPath + "/info/" + fieldName);
+        });
     }
 
     private void indexStatAliases(JsonNode stats, String path) {
